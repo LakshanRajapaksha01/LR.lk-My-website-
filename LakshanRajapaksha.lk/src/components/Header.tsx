@@ -8,7 +8,7 @@ const Header: React.FC = () => {
     <>
        <Box component={"header"} sx={{ backgroundColor: "white", width: "1535px", height: "400px" , pt: "270px" }} >
         <img src={headerimage} alt="Header" style={{ height: "200%", marginTop: "-430px", marginLeft: "830px" }} />
-       <Box sx={{ position: "relative", zIndex: 1, backgroundColor: ""}}>
+       <Box sx={{ position: "relative", zIndex: 1, backgroundColor: "", width: "600px", pl: "50px"}}>
         <Typography sx={{ fontSize: "2rem", fontWeight: "bold", color: "black", marginTop: "-500px" }}> Paper class එකට සම්බන්ධවන සිසුන් පහත whatsapp group එකට සම්බන්ධවන්න.</Typography>
        </Box>
       </Box>
