@@ -1,0 +1,83 @@
+.class-section {
+  margin: 40px auto;
+  max-width: 1400px;
+  text-align: center;
+  padding: 0 20px;
+}
+.class-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.class-subtitle {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+.class-cards {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 24px;
+  justify-content: center;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+.class-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  padding: 32px 24px;
+  min-width: 260px;
+  flex: 0 0 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: box-shadow 0.2s;
+}
+.class-card:hover {
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+}
+.class-card-header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 12px;
+}
+.class-grade {
+  background: #eaf3ff;
+  color: #2563eb;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+.class-students {
+  color: #888;
+  font-size: 0.95rem;
+}
+.class-subject {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 8px 0 16px 0;
+}
+.class-info {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 18px;
+}
+.join-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 0;
+  width: 100%;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: auto;
+  transition: background 0.2s;
+}
+.join-btn:hover {
+  background: #1746a2;
+}
