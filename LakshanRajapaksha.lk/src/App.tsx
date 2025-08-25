@@ -5,6 +5,7 @@ import Header from "./components/Header";
 import ClassCardsSection from "./components/ClassCardsSection";
 import ProcessSection from "./components/ProcessSection";
 import "./style.css";
+import Classes from "./components/classes";
 
 const App: React.FC = () => {
   return (
@@ -12,6 +13,7 @@ const App: React.FC = () => {
       <div>
         <NavigationBar />
         <Header />
+        <Classes />
         <ClassCardsSection />
         <ProcessSection />
         <Routes>

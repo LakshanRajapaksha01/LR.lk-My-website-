@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "./NavigationBar.css";
+import logo from "../assets/images/ChatGPT Image Aug 15, 2025, 02_24_04 AM.png";
 
 const NavigationBar: React.FC = () => {
   return (
@@ -8,7 +9,7 @@ const NavigationBar: React.FC = () => {
       <div className="nav-container">
         {/* Logo/Brand Section */}
         <div className="nav-brand">
-          <div className="brand-icon">📚</div>
+          <div className="brand-icon"><img src={logo} alt="Logo" width={35} height={35} /></div>
           <span className="brand-text">LakshanRajapaksha.lk</span>
         </div>
 
